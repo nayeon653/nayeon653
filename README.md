@@ -10,7 +10,8 @@
 </p>
 <p align="center">
   <strong>Ewha Womans University</strong><br />
-  AI &amp; Data Science Undergraduate
+  AI &amp; Data Science Undergraduate<br />
+  <a href="mailto:ona_dev2025@ewha.ac.kr">ona_dev2025@ewha.ac.kr</a>
 </p>
 
 ### Interests
